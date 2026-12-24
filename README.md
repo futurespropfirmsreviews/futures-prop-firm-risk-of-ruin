@@ -6,7 +6,7 @@ Risk of ruin sounds like a casino term, but in a futures prop firm evaluation it
 
 ## What numbers do you need before calculating?
 
-You need five inputs from your own trading record, ideally at least fifty to one hundred simulated or live trades taken with the exact strategy you will use. First, usable drawdown: the actual dollar distance from starting balance to the failure floor, not the advertised account size. Second, risk per trade in dollars, including a realistic allowance for slippage and commissions. Third, win rate. Fourth, average win divided by average loss, often called the payoff ratio. Fifth, your personal daily stop, because a daily stop truncates bad days and changes the maths. If you do not have a trade record yet, the honest conclusion is that you cannot estimate ruin risk, and a smaller, cheaper evaluation or more simulation is the rational next step.
+You need five inputs from your own trading record, ideally at least fifty to one hundred simulated or live trades taken with the exact strategy you will use. First, usable drawdown: the actual dollar distance from starting balance to the failure floor, not the advertised account size. Second, risk per trade in dollars, including a realistic allowance for slippage and commissions. Third, win rate. Fourth, average win divided by average loss, often called the payoff ratio. Fifth, your personal daily stop, because a daily stop truncates bad days and changes the math. If you do not have a trade record yet, the honest conclusion is that you cannot estimate ruin risk, and a smaller, cheaper evaluation or more simulation is the rational next step.
 
 ## How does the simple unit method work?
 
@@ -22,7 +22,7 @@ A personal daily stop — for example, stopping after two full losses or after l
 
 ## How do trailing drawdown and consistency rules affect ruin?
 
-A trailing drawdown that follows unrealised profit effectively shrinks your units as trades move in your favour and then retrace, raising ruin risk compared with a static floor of the same starting size. End-of-day trailing sits between the two. Consistency rules add a different constraint: even if you avoid ruin and reach the target, one oversized day may force extra trading days, each carrying fresh ruin risk. When comparing firms at [https://futurespropfirmsreviews.com/](https://futurespropfirmsreviews.com/) , therefore, do not compare drawdown dollars alone; compare drawdown type, daily loss rules and consistency requirements together, because together they define how many normal losing days you can survive.
+A trailing drawdown that follows unrealized profit effectively shrinks your units as trades move in your favor and then retrace, raising ruin risk compared with a static floor of the same starting size. End-of-day trailing sits between the two. Consistency rules add a different constraint: even if you avoid ruin and reach the target, one oversized day may force extra trading days, each carrying fresh ruin risk. When comparing firms, use https://futurespropfirmsreviews.com/ and do not compare drawdown dollars alone; compare drawdown type, daily loss rules and consistency requirements together, because together they define how many normal losing days you can survive.
 
 ## A worked example with round numbers
 
@@ -48,7 +48,7 @@ Risk of ruin turns account choice from a guess into arithmetic. Know your usable
 2. How many risk units should an evaluation account hold? More units mean lower ruin risk. Many traders aim for at least fifteen to twenty units of usable drawdown at their normal risk per trade.
 3. Does a higher win rate always mean lower ruin risk? No. Average win size matters too. A high win rate with small wins and large losses can still have negative expectancy and high ruin risk.
 4. How does a daily stop help? It caps damage from tilt and abnormal days, so ruin requires many bad days rather than one emotional session.
-5. Is trailing drawdown riskier than static drawdown? Generally yes at the same starting size, because the floor can move up with unrealised profit and shrink your remaining buffer.
+5. Is trailing drawdown riskier than static drawdown? Generally yes at the same starting size, because the floor can move up with unrealized profit and shrink your remaining buffer.
 6. Can micro contracts reduce ruin risk? Yes. Micros let you risk a smaller, precise dollar amount per trade, increasing the number of risk units your drawdown contains.
 7. How many trades do I need to estimate my statistics? Fifty is a minimum for a rough estimate; one hundred or more representative trades give a more reliable win rate and payoff ratio.
 8. Does a consistency rule affect ruin risk? Indirectly, yes. If it forces extra trading days after reaching the target, each extra day adds fresh chances to hit drawdown.
